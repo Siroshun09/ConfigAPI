@@ -15,15 +15,21 @@
  */
 
 plugins {
-    alias(libs.plugins.aggregated.javadoc.collector)
-    alias(libs.plugins.mavenPublication)
+    alias(libs.plugins.javaLib)
 }
 
-jcommon {
-    javaVersion = JavaVersion.VERSION_25
+jdk { release = 25 }
+tests { junit(libs.junit.bom) }
+
+publication {
+    description = "ConfigAPI: Codec4J support."
+    github("Siroshun09/ConfigAPI")
+    apache2()
+    developer("Siroshun09")
 }
 
 dependencies {
+    compileOnlyApi(libs.annotations)
     api(projects.configapiCore)
     api(libs.codec4j)
     testImplementation(projects.configapiTestSharedClasses)

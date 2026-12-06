@@ -15,10 +15,20 @@
  */
 
 plugins {
-    alias(libs.plugins.mavenPublication)
+    alias(libs.plugins.javaLib)
+}
+
+jdk { release = 21 }
+
+publication {
+    description = "ConfigAPI: all the modules in one dependency."
+    github("Siroshun09/ConfigAPI")
+    apache2()
+    developer("Siroshun09")
 }
 
 dependencies {
+    compileOnlyApi(libs.annotations)
     api(projects.configapiCore)
     api(projects.configapiFormatBinary)
     api(projects.configapiFormatGson)
