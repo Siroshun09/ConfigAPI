@@ -16,6 +16,10 @@
 
 package dev.siroshun.configapi.format.gson;
 
+import com.google.gson.TypeAdapter;
+import com.google.gson.stream.JsonReader;
+import com.google.gson.stream.JsonToken;
+import com.google.gson.stream.JsonWriter;
 import dev.siroshun.configapi.core.node.ArrayNode;
 import dev.siroshun.configapi.core.node.BooleanArray;
 import dev.siroshun.configapi.core.node.BooleanValue;
@@ -41,10 +45,6 @@ import dev.siroshun.configapi.core.node.NumberValue;
 import dev.siroshun.configapi.core.node.ShortArray;
 import dev.siroshun.configapi.core.node.ShortValue;
 import dev.siroshun.configapi.core.node.StringValue;
-import com.google.gson.TypeAdapter;
-import com.google.gson.stream.JsonReader;
-import com.google.gson.stream.JsonToken;
-import com.google.gson.stream.JsonWriter;
 
 import java.io.IOException;
 

@@ -16,7 +16,6 @@
 
 package dev.siroshun.configapi.serialization.record;
 
-import dev.siroshun.serialization.core.SerializationException;
 import dev.siroshun.serialization.annotation.DefaultBoolean;
 import dev.siroshun.serialization.annotation.DefaultByte;
 import dev.siroshun.serialization.annotation.DefaultChar;
@@ -32,6 +31,7 @@ import dev.siroshun.serialization.annotation.DefaultNull;
 import dev.siroshun.serialization.annotation.DefaultShort;
 import dev.siroshun.serialization.annotation.DefaultString;
 import dev.siroshun.serialization.annotation.MapType;
+import dev.siroshun.serialization.core.SerializationException;
 import dev.siroshun.serialization.core.key.Key;
 import dev.siroshun.serialization.core.key.KeyGenerator;
 import org.jetbrains.annotations.NotNull;
