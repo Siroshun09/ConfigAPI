@@ -18,9 +18,9 @@ package dev.siroshun.configapi.serialization.record;
 
 import dev.siroshun.configapi.core.node.LongArray;
 import dev.siroshun.configapi.core.node.Node;
+import dev.siroshun.serialization.annotation.CollectionType;
 import dev.siroshun.serialization.core.Serialization;
 import dev.siroshun.serialization.core.SerializationException;
-import dev.siroshun.serialization.annotation.CollectionType;
 import dev.siroshun.serialization.core.registry.SerializationRegistry;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;

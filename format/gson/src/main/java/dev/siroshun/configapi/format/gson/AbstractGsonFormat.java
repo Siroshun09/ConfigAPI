@@ -16,12 +16,12 @@
 
 package dev.siroshun.configapi.format.gson;
 
-import dev.siroshun.configapi.core.file.FileFormat;
-import dev.siroshun.configapi.core.node.Node;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.JsonIOException;
 import com.google.gson.TypeAdapter;
+import dev.siroshun.configapi.core.file.FileFormat;
+import dev.siroshun.configapi.core.node.Node;
 import org.jetbrains.annotations.NotNullByDefault;
 
 import java.io.IOException;

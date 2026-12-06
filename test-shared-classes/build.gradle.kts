@@ -14,7 +14,15 @@
  *     limitations under the License.
  */
 
+plugins {
+    `java-library`
+    alias(libs.plugins.jcommon)
+}
+
+jdk { release = 21 }
+
 dependencies {
+    compileOnlyApi(libs.annotations)
     implementation(projects.configapiCore)
     implementation(libs.junit.jupiter)
 }

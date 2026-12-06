@@ -16,18 +16,18 @@
 
 package dev.siroshun.configapi.format.gson;
 
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
 import dev.siroshun.configapi.core.file.FileFormat;
+import dev.siroshun.configapi.core.node.ArrayNode;
+import dev.siroshun.configapi.core.node.CharArray;
+import dev.siroshun.configapi.core.node.CharValue;
 import dev.siroshun.configapi.core.node.CommentedNode;
 import dev.siroshun.configapi.core.node.EnumValue;
-import dev.siroshun.configapi.core.node.ArrayNode;
 import dev.siroshun.configapi.core.node.ListNode;
 import dev.siroshun.configapi.core.node.MapNode;
 import dev.siroshun.configapi.core.node.Node;
 import dev.siroshun.configapi.core.node.NullNode;
-import com.google.gson.Gson;
-import com.google.gson.GsonBuilder;
-import dev.siroshun.configapi.core.node.CharArray;
-import dev.siroshun.configapi.core.node.CharValue;
 import dev.siroshun.configapi.core.node.ValueNode;
 import org.jetbrains.annotations.NotNullByDefault;
 

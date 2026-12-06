@@ -12,7 +12,7 @@ A configuration library for Java.
 
 ## Usage (Maven)
 
-Javadoc is [here](https://siroshun09.github.io/ConfigAPI/latest)
+Javadoc is on [javadoc.io](https://javadoc.io/doc/dev.siroshun.configapi/configapi-core)
 
 ### API
 
